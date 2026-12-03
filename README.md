@@ -1,9 +1,9 @@
-﻿### nihat
+### nihat
 
 i make small things that work. windows, no install, tiny.
 
 - <img src="perch.png" height="14" alt=""> [perch](https://github.com/nihat3371/perch): pixel claude on the taskbar, shows what claude code is doing and quota left
-- [snip](https://github.com/nihat3371/snip): ctrl+q region screenshot to clipboard, mark it up in red, last 10 copies one key away. ~50 KB
+- [snip](https://github.com/nihat3371/snip): ctrl+q region screenshot to clipboard, mark it up in red, last 10 copies one key away. rust, ~2 MB ram
 - [glint](https://github.com/nihat3371/glint): ctrl+space, ask claude about your screen
 - [mote](https://github.com/nihat3371/mote): markdown reader for windows, ~50 KB
 - [prism](https://github.com/nihat3371/prism): batch image converter, ~70 KB
