@@ -1,4 +1,4 @@
-### nihat
+﻿### nihat
 
 i make small things that work. windows, no install, tiny.
 
@@ -7,5 +7,5 @@ i make small things that work. windows, no install, tiny.
 - [glint](https://github.com/nihat3371/glint): ctrl+space, ask claude about your screen
 - [mote](https://github.com/nihat3371/mote): markdown reader for windows, ~50 KB
 - [prism](https://github.com/nihat3371/prism): batch image converter, ~70 KB
-- growth up: habit and time tracker that turns your day into xp. rewritten in rust, ~5 MB ram. not public yet
+- growth up: habit and time tracker that turns your day into xp. rust, ~5 MB ram. not public yet
 - [github-explorer-hipo](https://github.com/nihat3371/github-explorer-hipo): look up any github user, my 2023 hipo labs internship project
